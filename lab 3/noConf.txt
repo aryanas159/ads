@@ -1,0 +1,12 @@
+T1 R X
+T1 W X
+T2 R X
+T2 W X
+T1 R Y
+T1 W Y
+T3 R Y
+T3 W Y
+T2 R Z
+T2 W Z
+T3 R Z
+T3 W Z

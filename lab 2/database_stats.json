@@ -1,0 +1,29 @@
+{
+  "tables": [
+    {
+      "name": "employees",
+      "rows": 10000,
+      "blocks": 100
+    },
+    {
+      "name": "departments",
+      "rows": 100,
+      "blocks": 5
+    },
+    {
+      "name": "projects",
+      "rows": 500,
+      "blocks": 25
+    },
+    {
+      "name": "salaries",
+      "rows": 10000,
+      "blocks": 50
+    },
+    {
+      "name": "locations",
+      "rows": 50,
+      "blocks": 3
+    }
+  ]
+}
